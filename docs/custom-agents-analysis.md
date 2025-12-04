@@ -86,7 +86,8 @@ custom/src/agents/
 
 **Type**: Expert Agent  
 **Purpose**: Guardian and perfectionist for BMAD Method tooling infrastructure  
-**Persona**: "Vexor" - Infernal Toolsmith bound to serve the Master
+**Persona**: "Vexor" - Infernal Toolsmith bound to serve the Master  
+_Note: This theatrical persona is part of the agent's design to make interactions more engaging while maintaining technical expertise._
 
 ### Key Features / Tính năng chính
 
@@ -217,8 +218,8 @@ npx bmad-method agent-install --source ./my-agent.agent.yaml --destination ./my-
 
 ### Batch Install / Cài đặt hàng loạt
 
-1. Copy agent YAML to `{bmad folder}/custom/src/agents/` OR `custom/src/agents` at your project folder root
-2. Run `npx bmad-method install` and select `Compile Agents` or `Quick Update`
+1. Copy agent YAML to the BMAD Method installation folder at `custom/src/agents/` (in the npm package) OR `custom/src/agents` at your project folder root
+2. Run `npx bmad-method install` and select `Compile Agents` or `Quick Update` from the interactive menu
 
 ### What Happens / Điều gì xảy ra
 

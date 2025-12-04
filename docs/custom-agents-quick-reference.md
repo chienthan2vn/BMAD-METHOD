@@ -22,10 +22,10 @@ npx bmad-method agent-install --source ./custom/src/agents/commit-poet/commit-po
 npx bmad-method agent-install --source ./custom/src/agents/toolsmith/toolsmith.agent.yaml
 
 # Batch install (both)
-# 1. Ensure agents are in custom/src/agents/
-# 2. Run:
+# 1. Ensure agents are in custom/src/agents/ (in BMAD package or your project root)
+# 2. Run the interactive installer:
 npx bmad-method install
-# 3. Select "Compile Agents" or "Quick Update"
+# 3. Select "Compile Agents" or "Quick Update" from the menu
 ```
 
 ---

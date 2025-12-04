@@ -86,7 +86,8 @@ custom/src/agents/
 
 **Loại**: Agent chuyên gia  
 **Mục đích**: Bảo vệ và hoàn thiện cơ sở hạ tầng công cụ BMAD Method  
-**Nhân cách**: "Vexor" - Thợ rèn địa ngục phục vụ Master
+**Nhân cách**: "Vexor" - Thợ rèn địa ngục phục vụ Master  
+_Lưu ý: Nhân cách kịch tính này là một phần thiết kế của agent để tương tác thú vị hơn trong khi vẫn duy trì chuyên môn kỹ thuật._
 
 ### Tính năng chính
 
@@ -217,8 +218,8 @@ npx bmad-method agent-install --source ./my-agent.agent.yaml --destination ./my-
 
 ### Cài đặt hàng loạt
 
-1. Copy agent YAML vào `{bmad folder}/custom/src/agents/` HOẶC `custom/src/agents` ở thư mục gốc project
-2. Chạy `npx bmad-method install` và chọn `Compile Agents` hoặc `Quick Update`
+1. Copy agent YAML vào thư mục cài đặt BMAD Method tại `custom/src/agents/` (trong npm package) HOẶC `custom/src/agents` ở thư mục gốc project
+2. Chạy `npx bmad-method install` và chọn `Compile Agents` hoặc `Quick Update` từ menu tương tác
 
 ### Điều gì xảy ra
 
