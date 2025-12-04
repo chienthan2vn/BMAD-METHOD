@@ -98,6 +98,9 @@ Instructions for loading agents and running workflows in your development enviro
 
 ### Custom Agents
 
+- **[Custom Agents Analysis](./custom-agents-analysis.md)** - Complete analysis of custom agents folder structure and objectives
+- **[Custom Agents Analysis (Vietnamese)](./custom-agents-analysis-vi.md)** - Phân tích đầy đủ về cấu trúc và mục tiêu của custom agents
+- **[Custom Agents Quick Reference](./custom-agents-quick-reference.md)** - Quick start guide for using and creating custom agents
 - **[Custom Agent Installation](./custom-agent-installation.md)** - Install and personalize agents with `bmad agent-install`
 - [Agent Customization Guide](./agent-customization-guide.md) - Customize agent behavior and responses
 
